@@ -20,4 +20,12 @@ Install the .deb file:
 sudo apt install ./code_VERSION_amd64.deb
 ```
 
+---
 
+### Upgrade VScode
+
+```bash
+sudo apt update
+sudo apt install --only-upgrade code
+code --version
+```
