@@ -76,8 +76,18 @@ cd /home/mohsen/.config/Code/User
 settings.json
 ```
 
+---
+
 #### Update vscode
 ```bash
 sudo apt update
 sudo apt upgrade code
+```
+
+---
+
+### install the Codex extension in VS Code
+
+```bash
+code --install-extension openai.chatgpt
 ```
