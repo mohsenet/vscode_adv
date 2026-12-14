@@ -20,9 +20,12 @@ Install the .deb file:
 sudo apt install ./code_VERSION_amd64.deb
 ```
 
+
 ---
 
+
 ### Upgrade VScode
+
 
 ```bash
 sudo apt update
@@ -44,7 +47,9 @@ wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > pa
 sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
 ```
 
+
 ### Official APT Repository (Recommended)
+
 
 ```bash
 # 3. Add VS Code repository
